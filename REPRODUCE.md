@@ -1,80 +1,74 @@
-# How this repository was made (Victoria)
+# How this Victoria catalogue was made
 
-This file is written by the build on 2026-10-30, the day the source data was retrieved.
+This repository holds catalogue and legal-system facts only. It contains no law text. The baseline catalogue was collected on 30 October 2026, with repealed/revoked entries collected on 31 October 2026. Two entries were refreshed on 5 November 2026.
+
+## Catalogue refresh
+
+| Entry | Previous version / date | Refreshed version / date |
+| --- | --- | --- |
+| Crimes Act 1958 | 323 / 2026-09-30 | 324 / 2026-11-01 |
+| Fair Work (Commonwealth Powers) Act 2009 | 012 / 2019-05-31 | 013 / 2026-11-01 |
+
+Both official version rows say "1 Nov 2026". The catalogue publisher commit uses that source date and an explicit In-force-basis trailer. The version lists do not identify the amending Act. No such attribution is inferred.
+
+The append starts at published main `244d073b133f5982ed62beb4de44f93c14229dbd` and adds the catalogue commit `15c9be02d858783606999dbf7fb78174a50122eb`, followed by one closing commit with `Kind: documentation`. Every earlier commit and published tag remains unchanged. The closing documentation does not alter the catalogue entries.
 
 ## Sources
 
-| Source | Address | Retrieved | Licence |
+| Source | Address | Retrieved | Scope and licence |
 | --- | --- | --- | --- |
 | Victorian legislation website (Office of the Chief Parliamentary Counsel): Acts in force, version history of each Act | <https://www.legislation.vic.gov.au/in-force/acts> | 2026-10-30 | Facts only (title, act number, authorised version number and its in-force date); no text of any Act or page is reproduced |
 | Victorian legislation website (Office of the Chief Parliamentary Counsel): statutory rules in force, version history of each rule | <https://www.legislation.vic.gov.au/in-force/statutory-rules> | 2026-10-30 | Facts only (title, rule number, authorised version number and its in-force date); no text of any rule or page is reproduced |
 | Victorian legislation website (Office of the Chief Parliamentary Counsel): repealed Acts, version history of each | <https://www.legislation.vic.gov.au/repealed-revoked/acts> | 2026-10-31 | Facts only (title, number, authorised version number and its in-force date, and the repealed or revoked label on its page); no text of any Act, rule or page is reproduced |
 | Victorian legislation website (Office of the Chief Parliamentary Counsel): revoked statutory rules, version history of each | <https://www.legislation.vic.gov.au/repealed-revoked/statutory-rules> | 2026-10-31 | Facts only (title, number, authorised version number and its in-force date, and the repealed or revoked label on its page); no text of any Act, rule or page is reproduced |
 | Wikidata | <https://www.wikidata.org/wiki/Q36687> | 2026-10-30 | CC0 1.0 |
+| Victorian legislation website: Crimes Act 1958 catalogue | <https://www.legislation.vic.gov.au/in-force/acts/crimes-act-1958> | 2026-11-05 | Facts only: title, act number, authorised version number and in-force date; no law text. |
+| Victorian legislation website: Fair Work (Commonwealth Powers) Act 2009 catalogue | <https://www.legislation.vic.gov.au/in-force/acts/fair-work-commonwealth-powers-act-2009> | 2026-11-05 | Facts only: title, act number, authorised version number and in-force date; no law text. |
 
-Every word of law in this repository comes from these sources. Lexifina reads them and records each act's dated versions, and the laws that made each change, in one corpus file. This repository is built from that file.
+## Approved tools
 
-## What is in it
+The shared tools below come from [world-law-ops v1c main 3d49b9e](https://github.com/lexifina/world-law-ops/tree/3d49b9e76aee06d9eaf4746ba9b43d8890a6cd25/gitlaw_common), full revision `3d49b9e76aee06d9eaf4746ba9b43d8890a6cd25`. Every changed shared tool was compared byte for byte with that revision's shipped form: UTF-8 with LF newlines and private-marked passages removed by its approved docs_files rule. Unchanged jurisdiction-specific tools retain their published bytes.
 
-| Act | Title | Versions | Span |
-| --- | --- | ---: | --- |
-| `catalogue` | Catalogue of authorised versions of the Victorian Acts in force (title, act number, version number and in-force date only) | 1983 | 1997-07-01 to 2026-10-28 |
-| `statutory-rules` | Catalogue of authorised versions of the Victorian statutory rules in force (title, rule number, version number and in-force date only) | 702 | 2013-09-24 to 2026-10-28 |
-| `repealed-acts` | Catalogue of authorised versions of the repealed Victorian Acts (title, act number, version number and in-force date only) | 806 | 1997-07-01 to 2025-10-22 |
-| `revoked-statutory-rules` | Catalogue of authorised versions of the revoked Victorian statutory rules (title, rule number, version number and in-force date only) | 1880 | 1990-04-15 to 2026-03-11 |
-| `legal-system` | Victoria: legal system facts (Wikidata) | 2 | 1851-07-01 to 2026-10-30 |
+| Shipped file | Approved source path | Actual shipped Git blob |
+| --- | --- | --- |
+| tools/REPRODUCE.template.md | gitlaw_common/REPRODUCE.template.md | `2aefa31733346a960995610ad8745d04c9e41cd7` |
+| tools/SCHEMA.md | gitlaw_common/SCHEMA.md | `215d9818115ffcec91ded9bee50c1a43eb1103d4` |
+| tools/append.py | gitlaw_common/append.py | `d851381e4778d2b1eab9543ac80b7215fbe8957c` |
+| tools/build.py | gitlaw_common/build.py | `5b3be77557d5c14d270c489de8a126c0438c8e52` |
+| tools/check_repo.py | gitlaw_common/check.py | `e340718c28cd5b0edbe37bdeab1aac31427ada66` |
+| tools/corpus_images.py | gitlaw_common/corpus_images.py | `c4c71cb510a8cd857a708a0f34d2e6d8e991dfaa` |
+| tools/corpus_jurisdiction.py | gitlaw_common/corpus_jurisdiction.py | `3675b8a6c8e2ce16cc1cc3fb40c31188143483b3` |
+| tools/corpus_paths.py | gitlaw_common/corpus_paths.py | `ebe9d630765d8b31c34465bbd7a983db64943d67` |
+| tools/corpus_standard.py | gitlaw_common/corpus_standard.py | `cd020dfb6cd6cad8b6e02c07bf71047199c42421` |
+| tools/corpus_tables.py | gitlaw_common/corpus_tables.py | `63602f4ca1d4220895099d13e8d99c440f1db856` |
+| tools/current_text.py | gitlaw_common/current_text.py | `45ac18dd45124a1469b429aa1ce0928ea2b42cf4` |
+| tools/on.py | gitlaw_common/on.py | `4a8aa1c9a5e6bd8cc831b90a6e68c5a6f448a13c` |
+| tools/provision_index.py | gitlaw_common/provision_index.py | `d7bc60b24946cbb215dfb66df0be9214728a23c6` |
+| tools/publish_marker.py | gitlaw_common/publish_marker.py | `0b6356007d7c1367b5b9135253788a60caec3354` |
+| tools/published_parts.py | gitlaw_common/published_parts.py | `65ef0299566cb209d9e5e3caa251cf6f743c3e4d` |
 
-The build made 5373 commits:
+- Corpus SHA-256: `d6d4916865dd742e13514b3c3095fcf02b3251fb528b4aa03aace01ec72cd923`.
+- Builder blob hashes (`git hash-object` of shipped files): `tools/build.py` `5b3be77557d5c14d270c489de8a126c0438c8e52`, `tools/check_repo.py` `e340718c28cd5b0edbe37bdeab1aac31427ada66`, `tools/on.py` `4a8aa1c9a5e6bd8cc831b90a6e68c5a6f448a13c`.
 
-| Commits | Kind |
-| ---: | --- |
-| 5 | first version of an act |
-| 5368 | one law on its in-force day |
-| 0 | changes no amendment note explains, credited to the publisher |
+## Checks actually run
 
-Other counts:
-- 0 commits on the branch `future`: laws not yet in force on 2026-10-30.
-- 1 commits dated 1 January 1970: in force before 1970, with the real day in their `In-force` trailer.
-- 5368 laws in the record.
-- 10741 tags.
+Both the published baseline tools/check_repo.py and the approved v1c tools/check_repo.py passed against this refreshed catalogue and its corpus. These results were obtained before this final documentation was written; the final documentation commit preserves the same catalogue state.
 
-## Dates
+| Gate | Observed count |
+| --- | ---: |
+| acts | 5 |
+| versions | 5374 |
+| mismatches | 0 |
+| trailer_errors | 0 |
+| missing_in_force | 0 |
+| merges | 0 |
+| backwards | 0 |
+| future_dated | 0 |
 
-Each commit is dated at noon (Australia/Melbourne) on the day the change took effect. The other dates, enacted and published, are trailers.
+The history check reads each version on its source date and the preceding day. Separately, independent expressions over the official server-rendered HTML match all five metadata fields for both refreshed entries; 31 October still selects the unchanged previous versions. Comparisons of the published and approved readers, final-head checks, and the privacy audit are recorded in the accompanying review evidence.
 
-When a law gives no date of its own, the default rule applies: Catalogue entries are dated by the date the Victorian legislation website gives each authorised version (the day that version is in force from); they describe versions and are not law text. https://www.legislation.vic.gov.au/in-force/acts
+Two independent parses were byte-identical. No full-history rebuild comparison is claimed: this is an append to existing published history.
 
-## How the history is built
+## Model use and limits
 
-`tools/build.py` turns the corpus into this history in one pass: one commit per law, on the day it took effect. The same corpus always gives the same commit hashes. `tools/check_repo.py` reads every version back from git and compares it with the corpus. `tools/on.py` shows the law as it stood on any date. The corpus format is described in `tools/SCHEMA.md`.
-
-- Corpus: sha256 `dba26311df48da85936d458426ed222b9fbfbf92f92ae3a1d023f8e5c8fccd15` (15723829 bytes).
-- Builder blob hashes (`git hash-object`): `build.py` `a4faa25af85facb64b956b372f6b528aafdd7ec1`, `check.py` `3d00541d258745461ab52b1b0cb4e1716a27a95d`, `on.py` `644a6c0857fbcc72562032b58d57aa113fee0641`.
-- Python 3.12.10; git version 2.46.0.windows.1.
-
-## Checks
-
-5373 versions of 5 acts read back from git on the day each took effect and on the day before: 0 mismatches. Trailers: 0 commits whose trailers git cannot parse. Health: 0 merge commits on main, 0 commit dates that go backwards, 0 commits dated after the build.
-
-No second build of this corpus has been compared yet.
-
-## Decisions made by hand
-
-- No law text is published: the Victorian legislation website states that the Government Printer owns copyright in all Victorian legislation and that authorised electronic versions are published there for personal use only, and the Copyright Act 1968 (Cth) gives no exemption for State Acts. No Act text was fetched.
-- The catalogue holds facts only: for each Act in force, its title, act number, and each authorised version number with the date the website lists it as in force from. One file per Act; each new authorised version updates that file on its in-force day.
-- Each day's entries are credited to a "catalogue-<date>" record of the publisher, not to the amending Act: the version list does not name the Act that made each change.
-- Where an Act has two authorised versions dated the same day, the entry shows the higher version number.
-- Coverage: the Acts in force listed in the website's sitemap on the retrieval day. Statutory rules in force are catalogued the same way in statutory-rules/. The repealed Acts and revoked statutory rules listed in the sitemap are catalogued the same way in repealed-acts/ and revoked-statutory-rules/, each entry also giving the label on its page ("Repealed Act", "Revoked statutory rule"); their pages give no repeal or revocation day, so each file stays at its last authorised version and no commit marks the repeal or revocation. Legislation as made is not included. The earliest version listed for an Act is the oldest one the website holds (often from the late 1990s), not the Act as enacted.
-- Versions dated after the retrieval day go on the "future" branch.
-- Wikidata facts (CC0) form the "legal-system" act.
-
-## What AI did and did not do
-
-The scripts that read the sources and build this repository were written by Claude Code running Claude Opus 5.5 (`claude-opus-5-5`) under Lexifina's direction.
-
-No model wrote, translated or corrected legal text. No model runs at build time. Every word of law in this repository comes from the official sources above.
-
-The commit messages are written by `build.py` from the source data.
-
-Model use at data-build time:
-- Claude Code with Claude Opus 5.5 wrote Lexifina's code and chose the sources; it did not write or alter any legal text. The code is deterministic and runs no model.
+The existing catalogue tooling was authored under Lexifina's direction as recorded in the published history. GPT-6 wrote the job-local refresh and documentation wrappers, including the explicit source-date trailer. No model wrote, translated, corrected or reconstructed law text, and no model runs in the builder. Authorised legislation remains outside this metadata-only record.

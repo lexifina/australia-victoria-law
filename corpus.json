@@ -1,0 +1,17 @@
+{
+ "corpus": "au/victoria/acts",
+ "path": "australia/victoria/acts",
+ "scope": "selected-acts",
+ "acts": 5,
+ "future_branch": "future",
+ "publisher": "Office of the Chief Parliamentary Counsel, Victoria (legislation.vic.gov.au)",
+ "name": "Victoria",
+ "language": "en",
+ "coverage": "Catalogue metadata only, no law text: four catalogue groups covering 826 in-force Acts, 470 in-force statutory rules, 506 repealed Acts and 1779 revoked statutory rules, plus legal-system facts (five internal groups; 5374 dated group versions). This append refreshes only the Crimes Act 1958 and Fair Work (Commonwealth Powers) Act 2009 catalogue entries to versions in force from 1 November 2026.",
+ "history": "in-force",
+ "history_from": "1851-07-01",
+ "record_to": "2026-11-05",
+ "checked_on": "2026-11-05",
+ "record_note": "Catalogue metadata (titles, numbers, authorised-version numbers, in-force dates and official links) from the Office of the Chief Parliamentary Counsel, Victoria; legal-system facts from Wikidata. No law text is reproduced. This update changes only two catalogue entries, both dated 1 November 2026.",
+ "in_force_trailer": "In-force"
+}

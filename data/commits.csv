@@ -1,8 +1,8 @@
 day,kind,law,acts,files,branch
-1851-07-01,start,,legal-system,1,main
-1990-04-15,start,,revoked-statutory-rules,1,main
-1997-07-01,start,,catalogue,140,main
-1997-07-01,start,,repealed-acts,141,main
+1851-07-01,baseline,,legal-system,1,main
+1990-04-15,baseline,,revoked-statutory-rules,1,main
+1997-07-01,baseline,,catalogue,140,main
+1997-07-01,baseline,,repealed-acts,141,main
 1997-07-14,law,catalogue-1997-07-14,catalogue,12,main
 1997-07-14,law,repealed-catalogue-1997-07-14,repealed-acts,14,main
 1997-07-28,law,catalogue-1997-07-28,catalogue,19,main
@@ -3050,7 +3050,7 @@ day,kind,law,acts,files,branch
 2013-09-11,law,repealed-catalogue-2013-09-11,repealed-acts,1,main
 2013-09-17,law,revoked-catalogue-2013-09-17,revoked-statutory-rules,1,main
 2013-09-23,law,revoked-catalogue-2013-09-23,revoked-statutory-rules,2,main
-2013-09-24,start,,statutory-rules,1,main
+2013-09-24,baseline,,statutory-rules,1,main
 2013-09-24,law,revoked-catalogue-2013-09-24,revoked-statutory-rules,1,main
 2013-09-25,law,catalogue-2013-09-25,catalogue,14,main
 2013-09-25,law,repealed-catalogue-2013-09-25,repealed-acts,1,main
@@ -5372,3 +5372,4 @@ day,kind,law,acts,files,branch
 2026-10-28,law,catalogue-2026-10-28,catalogue,2,main
 2026-10-28,law,sr-catalogue-2026-10-28,statutory-rules,5,main
 2026-10-30,law,wikidata-2026-10-30,legal-system,3,main
+2026-11-01,law,catalogue-2026-11-01,catalogue,2,main
