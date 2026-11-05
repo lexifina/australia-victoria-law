@@ -1,10 +1,11 @@
 {
-  "path": "au-vic",
-  "code": "AU-VIC",
-  "name": "Victoria",
-  "level": "country",
-  "repo": "https://github.com/lexifina/australia-victoria-law",
-  "build": "built",
-  "register": "https://claude.ai/artifact/DdS9F6yqpPZtV2i7FGQhYZ",
-  "register_date": "2026-10-28"
+ "path": "australia/victoria",
+ "code": "AU-VIC",
+ "name": "Victoria",
+ "level": "subdivision",
+ "repo": "https://github.com/lexifina/australia-victoria-law",
+ "build": "built",
+ "register": "https://claude.ai/artifact/DdS9F6yqpPZtV2i7FGQhYZ",
+ "register_date": "2026-10-28",
+ "parent": "australia"
 }

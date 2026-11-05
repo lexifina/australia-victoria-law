@@ -10,7 +10,7 @@ It follows the shared design of [lexifina/global-law](https://github.com/lexifin
 
 | Folder | Act | Versions | History |
 | --- | --- | ---: | --- |
-| `catalogue/` | Catalogue of authorised versions of the Acts in force: title, act number, version number and in-force date only | 1983 | 1983 in-force days from 1 July 1997 to 28 October 2026 (13324 authorised versions of 826 Acts) |
+| `catalogue/` | Catalogue of authorised versions of the Acts in force: title, act number, version number and in-force date only | 1984 | 1984 in-force days from 1 July 1997 to 1 November 2026 (13326 authorised versions of 826 Acts) |
 | `statutory-rules/` | Catalogue of authorised versions of the statutory rules in force: title, rule number, version number and in-force date only | 702 | 702 in-force days from 24 September 2013 to 28 October 2026 (1248 authorised versions of 470 statutory rules) |
 | `repealed-acts/` | Catalogue of authorised versions of the repealed Acts: title, number, version number, in-force date and the page's label only | 806 | 806 in-force days from 1 July 1997 to 22 October 2025 (2956 authorised versions of 506 repealed Acts) |
 | `revoked-statutory-rules/` | Catalogue of authorised versions of the revoked statutory rules: title, number, version number, in-force date and the page's label only | 1880 | 1880 in-force days from 15 April 1990 to 11 March 2026 (5399 authorised versions of 1779 revoked statutory rules) |
@@ -22,7 +22,7 @@ Titles, act numbers, authorised version numbers and their in-force dates are fac
 
 ## Dates
 
-A catalogue entry is dated by the date the website gives that authorised version: the day it is in force from. Each day's entries are credited to a `catalogue-<date>` record of the publisher, because the version list does not name the amending Act. Days after the retrieval date (30 October 2026) are on the `future` branch.
+A catalogue entry is dated by the date the website gives that authorised version: the day it is in force from. Each day's entries are credited to a `catalogue-<date>` record of the publisher, because the version list does not name the amending Act. The catalogue was collected on 30 October 2026; the Crimes Act 1958 and Fair Work (Commonwealth Powers) Act 2009 entries were refreshed on 5 November 2026 to versions in force from 1 November 2026. Days after their recorded retrieval dates are on the `future` branch.
 
 ## How it is checked
 

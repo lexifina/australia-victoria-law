@@ -1,6 +1,6 @@
 # Catalogue of authorised versions of the Victorian Acts in force (title, act number, version number and in-force date only)
 
-Catalogue · 1983 versions, from 1997-07-01 (latest in force: 2026-10-28) · <https://www.legislation.vic.gov.au/in-force/acts>
+Catalogue · 1984 versions, from 1997-07-01 (latest in force: 2026-11-01) · <https://www.legislation.vic.gov.au/in-force/acts>
 
 | Provision | File | Changes | Last changed |
 | --- | --- | ---: | --- |
@@ -187,7 +187,7 @@ Catalogue · 1983 versions, from 1997-07-01 (latest in force: 2026-10-28) · <ht
 | Credit (Administration) Act 1984 | [credit-administration-act-1984.md](credit-administration-act-1984.md) | 19 | 2019-03-01 |
 | Credit (Commonwealth Powers) Act 2010 | [credit-commonwealth-powers-act-2010.md](credit-commonwealth-powers-act-2010.md) | 7 | 2020-04-06 |
 | Crime Statistics Act 2014 | [crime-statistics-act-2014.md](crime-statistics-act-2014.md) | 4 | 2025-05-13 |
-| Crimes Act 1958 | [crimes-act-1958.md](crimes-act-1958.md) | 178 | 2026-09-30 |
+| Crimes Act 1958 | [crimes-act-1958.md](crimes-act-1958.md) | 179 | 2026-11-01 |
 | Crimes (Assumed Identities) Act 2004 | [crimes-assumed-identities-act-2004.md](crimes-assumed-identities-act-2004.md) | 12 | 2025-12-10 |
 | Crimes (Controlled Operations) Act 2004 | [crimes-controlled-operations-act-2004.md](crimes-controlled-operations-act-2004.md) | 11 | 2025-02-10 |
 | Crimes (Mental Impairment and Unfitness to be Tried) Act 1997 | [crimes-mental-impairment-and-unfitness-be-tried-act-1997.md](crimes-mental-impairment-and-unfitness-be-tried-act-1997.md) | 46 | 2026-09-30 |
@@ -244,7 +244,7 @@ Catalogue · 1983 versions, from 1997-07-01 (latest in force: 2026-10-28) · <ht
 | Evidence Act 2008 | [evidence-act-2008.md](evidence-act-2008.md) | 18 | 2024-03-25 |
 | Evidence (Miscellaneous Provisions) Act 1958 | [evidence-miscellaneous-provisions-act-1958.md](evidence-miscellaneous-provisions-act-1958.md) | 70 | 2026-09-30 |
 | Extractive Industries (Lysterfield) Act 1986 | [extractive-industries-lysterfield-act-1986.md](extractive-industries-lysterfield-act-1986.md) | 2 | 2011-11-03 |
-| Fair Work (Commonwealth Powers) Act 2009 | [fair-work-commonwealth-powers-act-2009.md](fair-work-commonwealth-powers-act-2009.md) | 10 | 2019-05-31 |
+| Fair Work (Commonwealth Powers) Act 2009 | [fair-work-commonwealth-powers-act-2009.md](fair-work-commonwealth-powers-act-2009.md) | 11 | 2026-11-01 |
 | Fairfield Land Act 1985 | [fairfield-land-act-1985.md](fairfield-land-act-1985.md) | 1 | 1999-11-01 |
 | Family Violence Protection Act 2008 | [family-violence-protection-act-2008.md](family-violence-protection-act-2008.md) | 66 | 2026-09-30 |
 | Family Violence Reform Implementation Monitor Act 2016 | [family-violence-reform-implementation-monitor-act-2016.md](family-violence-reform-implementation-monitor-act-2016.md) | 2 | 2025-02-10 |
